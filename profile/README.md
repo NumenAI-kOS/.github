@@ -17,6 +17,10 @@ A Numenai organiza o conhecimento espalhado da empresa (documentos, conversas, t
 
 O conteúdo dos clientes não é usado para treinar modelos.
 
-## Contato
+## Contato · Contact · Contacto
 
-Site: [numenai.com.br](https://numenai.com.br). E-mail: [contato@numenaintelligence.com](mailto:contato@numenaintelligence.com). [LinkedIn](https://www.linkedin.com/company/numenai1/) · [Instagram](https://www.instagram.com/numen_ai/).
+| | |
+| --- | --- |
+| **Site · Website · Sitio** | [Português](https://numenai.com.br) · [English](https://numenai.com.br/en) · [Español](https://numenai.com.br/es) |
+| **E-mail · Email · Correo** | [contato@numenaintelligence.com](mailto:contato@numenaintelligence.com) |
+| **Redes · Social · Redes** | [LinkedIn](https://www.linkedin.com/company/numenai1/) · [Instagram](https://www.instagram.com/numen_ai/) |
