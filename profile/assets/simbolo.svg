@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-2 -2 32 32" role="img" aria-label="Numenai">
+  <!--
+    Logo da Organization (JSON-LD). Alta resolução (512x512; mínimo do Google:
+    112x112) e fundo transparente. Mesmo símbolo de app/icon.svg (referência do
+    desenho) e app/apple-icon.tsx; viewBox idêntico ao do favicon.
+  -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#00d4aa"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 2L25.26 8.5V21.5L14 28L2.74 21.5V8.5L14 2Z" stroke="url(#g)" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+  <circle cx="14" cy="14" r="3.4" fill="url(#g)"/>
+</svg>
