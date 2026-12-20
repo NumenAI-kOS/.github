@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
-  <img alt="Numenai: a camada de contexto dos seus agentes de IA" src="assets/banner-claro.png" width="100%">
+  <img alt="Numenai: o que a sua empresa sabe, na IA que você já usa" src="assets/banner-claro.png" width="100%">
 </picture>
 
 <p align="center"><a href="#português">Português</a> · <a href="#english">English</a> · <a href="#español">Español</a></p>
