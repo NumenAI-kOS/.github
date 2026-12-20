@@ -19,6 +19,4 @@ O conteúdo dos clientes não é usado para treinar modelos.
 
 ## Contato
 
-Site: [numenai.com.br](https://numenai.com.br). E-mail: [contato@numenaintelligence.com](mailto:contato@numenaintelligence.com). [LinkedIn](https://www.linkedin.com/company/numenai1/) · [Instagram](https://www.instagram.com/numen_ai/). Os repositórios do produto são privados.
-
-<sub>Identidade: a palavra "Numenai" em Inter semibold sobre branco quente <code>#FCFAF6</code>, tinta <code>#292622</code> e o gradiente petróleo <code>#0C6567</code> → verde <code>#006E55</code>; Newsreader nos títulos.</sub>
+Site: [numenai.com.br](https://numenai.com.br). E-mail: [contato@numenaintelligence.com](mailto:contato@numenaintelligence.com). [LinkedIn](https://www.linkedin.com/company/numenai1/) · [Instagram](https://www.instagram.com/numen_ai/).
